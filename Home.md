@@ -12,8 +12,8 @@ The Apache Sling Application Platform (asap)
 #### Download or build all Core modules (OSGi bundles) ####
 
 0. Composum Core Sling AP (com.composum.core.commons)
-* Composum Browser Javascript Libraries (com.composum.core.jslibs)
-* Composum Core Browser Utility (com.composum.core.console)
+* Composum Core Javascript Libraries (com.composum.core.jslibs)
+* Composum Core Console (com.composum.core.console)
 
 #### Configuration ####
 
