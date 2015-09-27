@@ -1,11 +1,25 @@
 # Composum - Core #
 
-The Apache Sling Application Platform (asap)
+An Apache Sling Application Platform (asap) project.
 
 ### What is this repository for? ###
 
-* sling/core modules - a raw JCR modification application (JCR Browser)
-* browser link: /bin/browser.html
+* a collection of useful tools for the Apache Sling framework
+
+Starting with a 'Slingified' JCR browser.
+
+![Sling/JCR browser view](https://github.com/ist-dresden/composum/wiki/browser/images/browser-props.png)
+
+with a lot of useful features:
+
+* repository tree with configurable filters
+* node creation / deletion / move / reorder
+* property manipulation
+* binary data upload / download
+* component rendering and asset view
+* template based queries with history
+* JSON view, download and upload
+* ACL view and manipulation
 
 ### How do I get set up? ###
 
@@ -14,6 +28,8 @@ The Apache Sling Application Platform (asap)
 0. Composum Core Sling AP (com.composum.core.commons)
 * Composum Core Javascript Libraries (com.composum.core.jslibs)
 * Composum Core Console (com.composum.core.console)
+
+the latest release is [Release 1.1](https://github.com/ist-dresden/composum/releases/tag/release-1.1.0)
 
 #### Configuration ####
 
@@ -31,3 +47,5 @@ no configuration
 
 Install all bundles using the OSGi Web Console or by the HTTP-API.
 No further installation steps necessary.
+
+Start it with a simple '/bin/browser.html' on your Apache Sling based system.
