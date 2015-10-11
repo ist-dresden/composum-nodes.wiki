@@ -29,7 +29,7 @@ with a lot of useful features:
 * Composum Core Javascript Libraries (com.composum.core.jslibs)
 * Composum Core Console (com.composum.core.console)
 
-the latest release is [Release 1.1](https://github.com/ist-dresden/composum/releases/tag/release-1.1.2)
+the latest release is [Release 1.2](https://github.com/ist-dresden/composum/releases/tag/release-1.2.1)
 
 #### Configuration ####
 
