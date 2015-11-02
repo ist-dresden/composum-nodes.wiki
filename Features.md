@@ -1,7 +1,9 @@
 ## Filters
 
-The resource tree uses preconfigured filters to define a scope of the resource content. The 'default' filter for example hides all special content nodes of the repository such as ACLs or node types. If you want to see all resources/nodes the the 'unfiltered' filter configuration is the right choice.
+The resource tree uses filters to define the current scope of interest of the resource content. The 'default' filter for example hides all special content nodes of the repository such as ACLs or node types. If you want to see all resources/nodes the the 'unfiltered' filter configuration is the right choice.
 
-Some filters are preconfigured and used by the Composum Console Browser for special purposes such as the selection of node reference targets (needs 'referenceable' nodes) on which is used the preconfigured 'referenceable' filter.
+Some filters are preconfigured and used by the Composum Console Browser implementation for special purposes such as the selection of node reference targets (needs 'referenceable' nodes) with the preconfigured 'referenceable' filter.
 
-All Filter configurations can be modified or extended in the OSGi configuration. You can add your own filters or modify the preconfigured filters. A filter is declared by a string in a kind of an RPN using short names of the filter implementation classes, for example: 
+All Filter configurations can be modified or extended in the OSGi configuration. You can add your own filters or modify the preconfigured filters. A filter is declared by a string in a kind of an RPN using short names of the filter implementation classes and regular expressions to describe the filter rules, for example - the 'Page' filter:
+`or{ResourceType(+'^[a-z]+:.*[Pp]age$'),and{PrimaryType(+'^nt:file$'),MimeType(+'^text/html$')}}`
+selects all resources which name ends as 'page' and starts with a namespace or file resources with the HTML mime type.
