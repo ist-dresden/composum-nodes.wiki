@@ -2,6 +2,8 @@
 
 Working in the Repository you often switch between different nodes. To make this easier the 'features' feature is now available. You can mark resources as favorites and toggle between the tree view an the favorites view in the left navigation area. 
 
+![Filters](https://github.com/ist-dresden/composum/wiki/images/features/filters.png)
+
 ## Filters
 
 The resource tree uses filters to define the current scope of interest of the resource content. The 'default' filter for example hides all special content nodes of the repository such as ACLs or node types. If you want to see all resources/nodes the the 'unfiltered' filter configuration is the right choice.
