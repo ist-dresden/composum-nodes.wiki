@@ -11,3 +11,5 @@ All Filter configurations can be modified or extended in the OSGi configuration 
 selects all resources which name ends as 'page' and starts with a namespace or file resources with the HTML mime type.
 
 You can select your filter in the tree actions toolbar on the bottom of the tree. The selected filter is also used to filter out the query results unless this filter usage is switched off in the query panel.
+
+![Filters](https://github.com/ist-dresden/composum/wiki/images/features/filters.png)
