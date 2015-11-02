@@ -1,8 +1,8 @@
-## Favorites (new)
+## Favorites <sup>(new)</sup>
 
 Working in the Repository you often switch between different nodes. To make this easier the 'features' feature is now available. You can mark resources as favorites and toggle between the tree view and the favorites view in the left navigation area. 
 
-![Filters](https://github.com/ist-dresden/composum/wiki/images/features/favorites.png)
+![Favorites](https://github.com/ist-dresden/composum/wiki/images/features/favorites.png)
 
 The favorites view lists all marked favorites sorted by their path on the views top area. The bottom area lists the last 20 resources selected recently. This list is filled automatically.
 
