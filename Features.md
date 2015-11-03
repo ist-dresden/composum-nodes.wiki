@@ -6,6 +6,14 @@ Working in the Repository you often switch between different nodes. To make this
 
 The favorites view lists all marked favorites sorted by their path on the views top area. The bottom area lists the last 20 resources selected recently. This list is filled automatically.
 
+## Script Runner <sup>(new)</sup>
+
+Selecting a node which is a Groovy script file an additional feature is available in the text view of such a node. This Groovy Runner feature enables the execution of the selected script on the repositories server. The script implementation provides some useful variables to access the repository such as the session, a resource recover, the bundle context and much more, but you can configure your own script setup in the OSGi configuration.
+
+![Script Runner](https://github.com/ist-dresden/composum/wiki/images/features/groovyrunner.png)
+
+The favorites view lists all marked favorites sorted by their path on the views top area. The bottom area lists the last 20 resources selected recently. This list is filled automatically.
+
 ## Filters
 
 The resource tree uses filters to define the current scope of interest of the resource content. The 'default' filter for example hides all special content nodes of the repository such as ACLs or node types. If you want to see all resources/nodes the the 'unfiltered' filter configuration is the right choice.
