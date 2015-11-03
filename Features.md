@@ -8,11 +8,11 @@ The favorites view lists all marked favorites sorted by their path on the views 
 
 ## Script Runner <sup>(new)</sup>
 
-Selecting a node which is a Groovy script file an additional feature is available in the text view of such a node. This Groovy Runner feature enables the execution of the selected script on the repositories server. The script implementation provides some useful variables to access the repository such as the session, a resource recover, the bundle context and much more, but you can configure your own script setup in the OSGi configuration.
+Selecting a node which is a Groovy script file an additional feature is available in the text view of such a node. This Groovy Runner feature enables the execution of the selected script on the repositories server.
 
 ![Script Runner](https://github.com/ist-dresden/composum/wiki/images/features/groovyrunner.png)
 
-The favorites view lists all marked favorites sorted by their path on the views top area. The bottom area lists the last 20 resources selected recently. This list is filled automatically.
+The script implementation provides some useful variables to access the repository such as the session, a resource recover, the bundle context and much more, but you can configure your own script setup in the OSGi configuration.
 
 ## Filters
 
