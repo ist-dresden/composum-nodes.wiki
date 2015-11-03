@@ -1,4 +1,4 @@
-## Favorites <sup>(new)</sup>
+## Favorites <sup>(new in 1.3)</sup>
 
 Working in the Repository you often switch between different nodes. To make this easier the 'features' feature is now available. You can mark resources as favorites and toggle between the tree view and the favorites view in the left navigation area. 
 
@@ -6,7 +6,7 @@ Working in the Repository you often switch between different nodes. To make this
 
 The favorites view lists all marked favorites sorted by their path on the views top area. The bottom area lists the last 20 resources selected recently. This list is filled automatically.
 
-## Script Runner <sup>(new)</sup>
+## Script Runner <sup>(new in 1.3)</sup>
 
 Selecting a node which is a Groovy script file an additional feature is available in the text view of such a node. This Groovy Runner feature enables the execution of the selected script on the repositories server.
 
