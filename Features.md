@@ -12,7 +12,7 @@ Selecting a node which is a Groovy script file an additional feature is availabl
 
 ![Script Runner](https://github.com/ist-dresden/composum/wiki/images/features/groovyrunner.png)
 
-The script implementation provides some useful variables to access the repository such as the session, a resource recover, the bundle context and much more, but you can configure your own script setup in the OSGi configuration.
+The script implementation provides some useful variables to access the repository such as the session, a resource resolver, the bundle context and much more, but you can configure your own script runner setup script in the OSGi configuration.
 
 ## Filters
 
