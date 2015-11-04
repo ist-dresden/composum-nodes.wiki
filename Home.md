@@ -10,7 +10,7 @@ Starting with a 'Slingified' JCR browser.
 
 ![Sling/JCR browser view](https://github.com/ist-dresden/composum/wiki/browser/images/browser-props.png)
 
-with a lot of [useful features](./Features):
+with a lot of [useful features](./Browser-Features):
 
 * repository tree with configurable filters
 * node creation / deletion / move / reorder
@@ -21,7 +21,7 @@ with a lot of [useful features](./Features):
 * JSON view, download and upload
 * ACL view and manipulation
 
-see also: [Features Overview](./Features)
+see also: [Features Overview](./Browser-Features)
 
 ### How do I get set up? ###
 
