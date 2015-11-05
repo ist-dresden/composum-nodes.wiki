@@ -31,7 +31,7 @@ see also: [Features Overview](./Browser-Features)
 * Composum Core Javascript Libraries (com.composum.core.jslibs)
 * Composum Core Console (com.composum.core.console)
 
-the latest release is [Release 1.2](https://github.com/ist-dresden/composum/releases/tag/release-1.2.1)
+the latest release is [Release 1.32](https://github.com/ist-dresden/composum/releases/tag/release-1.3.0)
 
 #### Configuration ####
 
