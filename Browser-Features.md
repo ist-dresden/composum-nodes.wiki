@@ -1,6 +1,6 @@
 ## Favorites <sup>(new in 1.3)</sup>
 
-Working in the Repository you often switch between different nodes. To make this easier the 'features' feature is now available. You can mark resources as favorites and toggle between the tree view and the favorites view in the left navigation area. 
+Working in the Repository you often switch between different nodes. To make this easier the 'favorites' feature is now available. You can mark resources as favorites and toggle between the tree view and the favorites view in the left navigation area. 
 
 ![Favorites](https://github.com/ist-dresden/composum/wiki/images/features/favorites.png)
 
