@@ -27,9 +27,10 @@ see also: [Features Overview](./Browser-Features)
 
 #### Download or build all Core modules (OSGi bundles) ####
 
-0. Composum Core Sling AP (com.composum.core.commons)
+0. Composum Core Sling API (com.composum.core.commons)
 * Composum Core Javascript Libraries (com.composum.core.jslibs)
 * Composum Core Console (com.composum.core.console)
+* Composum Core User Management (com.composum.core.usermgnt)
 
 the latest release is [Release 1.3](https://github.com/ist-dresden/composum/releases/tag/release-1.3.0)
 
@@ -39,8 +40,7 @@ no configuration
 
 #### Dependencies ####
 
-0. Sling Launchpad 7, Adobe AEM 5.6, 6.0 (works fine) 
-  - Adobe AEM 6.1 is currently not recommended (there is some trouble with the Repository)
+0. Sling Launchpad 7, Adobe AEM 5.6, 6.0, 6.1
 * 3rd party libraries accessible as OSGi bundles (probably always present)
   - Apache Commons Lang 3
 * Java 1.7
