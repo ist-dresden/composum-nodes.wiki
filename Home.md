@@ -32,7 +32,7 @@ see also: [Features Overview](./Browser-Features)
 * Composum Core Console (com.composum.core.console)
 * Composum Core User Management (com.composum.core.usermgnt)
 
-the latest release is [Release 1.4](https://github.com/ist-dresden/composum/releases/tag/release-1.4.0)
+the latest release is [Release 1.5](https://github.com/ist-dresden/composum/releases/tag/release-1.5.0)
 
 #### Configuration ####
 
