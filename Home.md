@@ -40,7 +40,7 @@ no configuration
 
 #### Dependencies ####
 
-0. Sling Launchpad 7, 8, 9-SNAPSSHOT; Adobe AEM 5.6, 6.0, 6.1, 6.2
+0. Sling Launchpad 7, 8, 9-SNAPSHOT; Adobe AEM 5.6, 6.0, 6.1, 6.2
 * 3rd party libraries accessible as OSGi bundles (probably always present)
   - Apache Commons Lang 3
 * Java 1.7
