@@ -17,6 +17,7 @@ The URL to the nodes view is built by the following rule:
 Each modifier is only used to build the URL if not empty; the extension is used as specified if not empty otherwise 'html' is used as default extension.
 
 You can open this URL in a new browser tab by clicking on the rightmost button in the HTML view toolbar.
+With the leftmost button you are toggling the mapping mode for the URL; if mapping is 'on' the URL is transformed by a final 'resolver.map()'.
 
 ## Favorites <sup>(new in 1.3)</sup>
 
