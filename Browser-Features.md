@@ -14,7 +14,9 @@ The URL to the nodes view is built by the following rule:
 
 `[<path prefix>]<node path>[.<selectors>][.<extension>][/<suffix>][?<parameters]`
 
-Each modifier is only used to build the URL if not empty; the extension is used as specified if not empty otherwise 'html' is used as default extension.
+Each modifier is used only to build the URL if not empty; the extension is used as specified
+if not empty otherwise 'html' is used as default extension instead of the specified value is '-';
+in this case no extension is added to the nodes URL.
 
 You can open this URL in a new browser tab by clicking on the rightmost button in the HTML view toolbar.
 With the leftmost button you are toggling the mapping mode for the URL; if mapping is 'on' the URL is transformed by a final 'resolver.map()'.
