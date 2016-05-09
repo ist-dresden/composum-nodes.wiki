@@ -1,12 +1,20 @@
-# Composum - Core #
+# _Composum_
 
 An Apache Sling Application Platform (asap) project.
 
-### What is this repository for? ###
+### What is this repository for?
 
 * a collection of useful tools for the Apache Sling framework
 
-Starting with a 'Slingified' JCR browser.
+Starting with the Core Console...
+
+## _Composum Core Console_
+
+The Composum Core Console consist of a set of useful administration and development tools for the Sling Framework.
+
+### JCR Browser.
+
+The _Composum Browser_ gives you the ability to explore your Sling repository
 
 ![Sling/JCR browser view](https://github.com/ist-dresden/composum/wiki/browser/images/browser-props.png)
 
@@ -20,12 +28,23 @@ with a lot of [useful features](./Browser-Features):
 * template based queries with history
 * JSON view, download and upload
 * ACL view and manipulation
+* Groovy script execution
 
-see also: [Features Overview](./Browser-Features)
+see also: [Browser Features](./Browser-Features)
 
-### How do I get set up? ###
+### Package Manager
 
-#### Download or build all Core modules (OSGi bundles) ####
+To export and import collections of content nodes the [Apache Jackrabbit FileVault](https://jackrabbit.apache.org/filevault/) extension is very useful.
+
+The _Composum Package Manger_ adds a user interface to the Jackrabbit Vault and makes is easy to manage Vault packages.
+
+![Package Manager](https://github.com/ist-dresden/composum/wiki/pckgmgr/images/package-manager.png)
+
+see also: [Package Manager](./Package-Manager)
+
+### How do I get set up?
+
+#### Download or build all Core modules (OSGi bundles)
 
 1. Composum Core Sling API (com.composum.core.commons)
 1. Composum Core Javascript Libraries (com.composum.core.jslibs)
@@ -34,18 +53,18 @@ see also: [Features Overview](./Browser-Features)
 
 the latest release is [Release 1.5.2](https://github.com/ist-dresden/composum/releases/tag/release-1.5.2)
 
-#### Configuration ####
+#### Configuration
 
 no configuration
 
-#### Dependencies ####
+#### Dependencies
 
 1. Sling Launchpad 7, 8, 9; Adobe AEM 5.6, 6.0, 6.1, 6.2
 1. 3rd party libraries accessible as OSGi bundles (probably always present)
    - Apache Commons Lang 3
 1. Java 1.7
 
-#### Deployment instructions ####
+#### Deployment instructions
 
 Install all bundles using the OSGi Web Console or by the HTTP-API.
 No further installation steps necessary.
