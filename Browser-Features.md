@@ -1,11 +1,11 @@
 ## HTML Preview <sup>(improved in 1.5)</sup>
 
-If you select the preview tab in your node browser then each node which can be displayed such as pages, renderable content node, images and videos.
+If you select the preview tab in your node browser then each node which can be displayed such as pages, renderable content nodes, images and videos is rendered on node selection.
 For all renderable content nodes (must have a 'sling:resourceType' property) the URL can be parameterized in the user interface.
 
 ![HTML view](https://github.com/ist-dresden/composum/wiki/images/features/html-view-browsing.png)
 
-During browsing through the repository the appropriate view type for the selected node is used automatically.
+During browsing through the repository the appropriate view type (HTML, image, video) for the selected node is displayed automatically.
 If the HTML view type is shown a set of properties can be specified to modify the URL used to render the node.
 
 ![HTML parameterized](https://github.com/ist-dresden/composum/wiki/images/features/html-view-parameterizing.png)
