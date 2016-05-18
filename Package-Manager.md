@@ -1,6 +1,6 @@
 # Packages
 
-The Package Manager is a Composum Console Module which provides a user interface for the [Jackrabbit Vault Bundle](https://jackrabbit.apache.org/filevault/) which handles Content Packages.
+The Package Manager for [Apache Sling](https://sling.apache.org/) is a Composum Console Module which provides a user interface for the [Jackrabbit Vault Bundle](https://jackrabbit.apache.org/filevault/) which handles Content Packages.
 The [Jackrabbit Vault Bundle](https://jackrabbit.apache.org/filevault/) must be installed and active to use the Composum Package Manager console,
 _if the Vault bundle is not available the Package Manager is not visible in the Composum Console Main Menu_.
 
