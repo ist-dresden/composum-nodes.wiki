@@ -51,7 +51,7 @@ see also: [Package Manager](./Package-Manager)
 1. Composum Core Console (com.composum.core.console)
 1. Composum Core User Management (com.composum.core.usermgnt)
 
-the latest release is [Release 1.5.2](https://github.com/ist-dresden/composum/releases/tag/release-1.5.2)
+the latest release is [Release 1.5.3](https://github.com/ist-dresden/composum/releases/tag/release-1.5.3)
 
 #### Configuration
 
