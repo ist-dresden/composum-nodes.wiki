@@ -49,6 +49,7 @@ see also: [Package Manager](./Package-Manager)
 1. Composum Core Sling API (com.composum.core.commons)
 1. Composum Core Javascript Libraries (com.composum.core.jslibs)
 1. Composum Core Console (com.composum.core.console)
+1. Composum Core Package Manager (com.composum.core.pckgmgr)
 1. Composum Core User Management (com.composum.core.usermgnt)
 
 the latest release is [Release 1.5.3](https://github.com/ist-dresden/composum/releases/tag/release-1.5.3)
