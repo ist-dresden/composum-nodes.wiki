@@ -80,7 +80,7 @@ If you already have a package file then you can upload it and than modify or ins
 Another way to create a package ist the deployment via HTTP request. A request like
 
 ```
-curl -u admin:admin -F file=@my-package-1.0.0.zip  http://localhost:8080/bin/core/package.service.html
+curl -u admin:admin -F file=@my-package-1.0.0.zip  http://localhost:8080/bin/cpm/package.service.html
 ```
 
 uploads a package file and installs it. This can be used in an Maven build configuration like
@@ -97,7 +97,7 @@ uploads a package file and installs it. This can be used in an Maven build confi
                 <extensions>true</extensions>
                 <configuration>
                     <failOnError>true</failOnError>
-                    <targetURL>http://${sling.host}:${sling.port}${sling.context}/bin/core/package.service.html</targetURL>
+                    <targetURL>http://${sling.host}:${sling.port}${sling.context}/bin/cpm/package.service.html</targetURL>
                     <userId>${sling.user}</userId>
                     <password>${sling.password}</password>
                     <useProxy>false</useProxy>
